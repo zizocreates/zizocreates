@@ -11,4 +11,4 @@ I build things that make life easier: tools that save time and effort, so there 
 
 ### → [zizocreates.pages.dev](https://zizocreates.pages.dev/work/)
 
-I speak English, French and Arabic, and I hold the French DELF B2 (85/100).
+I speak English, French and Arabic, and I hold the French DELF B2.
