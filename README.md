@@ -10,5 +10,3 @@ I build things that make life easier: tools that save time and effort, so there 
 **Private, but you can try them live in the browser:** BasilBot (an AI email agent a small business runs on every day), SnapStyle, Stock Overflow and more, on my portfolio:
 
 ### → [zizocreates.pages.dev](https://zizocreates.pages.dev/work/)
-
-I speak English, French and Arabic, and I hold the French DELF B2.
